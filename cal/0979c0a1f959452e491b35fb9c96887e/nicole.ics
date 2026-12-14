@@ -1,0 +1,300 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Reliance Property Management//Guesty Tasks Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Guesty Tasks - Nicole Krenzin
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT3H
+X-PUBLISHED-TTL:PT3H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:guesty-task-6af65d3a2ff9f5cd8e54f530@reliance-guesty-feed
+DTSTAMP:20261214T215419Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261115
+TRANSP:TRANSPARENT
+SUMMARY:Ring and lock battery
+DESCRIPTION:Status: completed\nTask: MNT-15  Type: maintenance\nWindow: can
+  start after Thu Nov 12 06:30 PM CT to must finish before Sat Nov 14 06:30
+  PM CT\n\nNotes:\nRing Camera\nLONDON - 26%\nFAIRWAY FRONTDOOR - 48% \nFAI
+ RWAY DRIVEWAY - 29%\nWHEATLEY - 41%\nBENTON CARPORT - 1%\n\nSmart lock\nRE
+ ADING - 45%\nDEADHORSE - 35%\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6af86d7d9cfcb7ba6e11e712@reliance-guesty-feed
+DTSTAMP:20261214T215419Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+TRANSP:TRANSPARENT
+SUMMARY:Clean sunroom windows - 52SWANAGE - NEW
+LOCATION:52 Swanage Drive\, Bella Vista\, Arkansas 72715\, United States of
+  America
+DESCRIPTION:Status: confirmed\nTask: CLN-273  Type: cleaning\nWindow: can s
+ tart after Sat Nov 14 08:17 AM CT to must finish before Sat Nov 14\nListin
+ g: 52SWANAGE - NEW  / NEW! Dog Friendly+Lakefront+Sleeps 9+2 King Beds\nRe
+ servation: HM4W3DM3XY\n\nNotes:\nInspect and clean sunroom windows. Guest 
+ reports windows too dirty to enjoy lake view from main floor. Guest quote:
+  "So hard to enjoy the lake from main floor with dirty windows."\n\nListin
+ g in Guesty: https://app.guesty.com/properties/6a8c9343831407001303f5dc/su
+ mmary\nReservation in Guesty: https://app.guesty.com/reservations/6af3453b
+ d1b718e389472d6a/summary
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6af7369c511145532d14e876@reliance-guesty-feed
+DTSTAMP:20261214T215419Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261118
+TRANSP:TRANSPARENT
+SUMMARY:Stratton Landscaping - 1102STRATTON- NEW
+LOCATION:1102 Stratton Road\, Rogers\, Arkansas 72756\, United States of Am
+ erica
+DESCRIPTION:Status: confirmed\nTask: MNT-17  Type: maintenance\nWindow: can
+  start after Fri Nov 13 10:00 AM CT to must finish before Tue Nov 17 10:00
+  AM CT\nListing: 1102STRATTON- NEW / 5 Acre Farmhouse+Dog Friendly+Game Ro
+ om+2 King Bed\n\nNotes:\nHe wants a first cleanup with pruning and weeding
+  of all the flowerbeds\, then a cleanup at least twice a year. He also say
+ s the Christmas tree and decor should arrive in the next few days.\n\nPlea
+ se schedule Edwin for quote. Communicate result with Taylor so she can let
+  the owner know.\n\nListing in Guesty: https://app.guesty.com/properties/6
+ a8c9323fd3983001231f807/summary
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6b1d6625af1b1f257397a58d@reliance-guesty-feed
+DTSTAMP:20261214T215419Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
+SUMMARY:Repair broken barstool slat - 2801NOTTINGHAM - NEW
+LOCATION:2801 Southwest Nottingham Avenue\, Bentonville\, Arkansas 72713\, 
+ United States of America
+DESCRIPTION:Status: confirmed\nTask: MNT-33  Type: maintenance\nWindow: can
+  start after Sat Dec 12 09:20 AM CT to must finish before Sun Dec 13\nList
+ ing: 2801NOTTINGHAM - NEW  / Family Fun+2 KING Beds+Nerf Wall+Home Gym+Poo
+ l\nReservation: HM3DECFWPS\n\nNotes:\nInspect and repair barstool. Guest r
+ eports a broken barstool slat\, possibly loose before breaking. Guest quot
+ e: "this barstool slat was broken. It could've happened when one of the ki
+ ds climbed into the stool"\n\nListing in Guesty: https://app.guesty.com/pr
+ operties/6a8c9318e4b164001212b83d/summary\nReservation in Guesty: https://
+ app.guesty.com/reservations/6b01c8761c56f5bfbbe86999/summary
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6b201778ce5b08450da6decc@reliance-guesty-feed
+DTSTAMP:20261214T215419Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261225
+TRANSP:TRANSPARENT
+SUMMARY:Items to check - 3269HORSE - NEW
+LOCATION:3269 Dead Horse Mountain Road\, Fayetteville\, Arkansas 72701\, Un
+ ited States of America
+DESCRIPTION:Status: confirmed\nTask: INS-93  Type: inspection\nWindow: can 
+ start after Mon Dec 14 10:15 AM CT to must finish before Thu Dec 24 04:00 
+ PM CT\nListing: 3269HORSE - NEW  / NEW! Pool+Hot Tub+Dogs OK! Game Room\n\
+ nNotes:\nItems to Address:\n- Firepit: No firepit was available\, despite 
+ being advertised.\n- Stairway Safety: Handrails are needed on the stairs l
+ eading to the upstairs game room area.\n- Pool Table Light: The light abov
+ e the pool table is missing bulbs and is not working.\n- Dishwasher: The d
+ ishwasher needs to be secured under the cabinet\, as it moves when loading
+  dishes.\n- TVs/Remotes: Guest could only get the main living room TV to w
+ ork. The remotes for the other TVs may not be functioning properly.\n\nLis
+ ting in Guesty: https://app.guesty.com/properties/6a8c934dc666c80010fd6717
+ /summary
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6afe1f731dc3644aa259316c@reliance-guesty-feed
+DTSTAMP:20261214T215419Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+TRANSP:TRANSPARENT
+SUMMARY:Repair propane fire pit tank valve leak - 3RODING - NEW
+LOCATION:3 Roding Circle\, Bella Vista\, Arkansas 72715\, United States of 
+ America
+DESCRIPTION:Status: completed\nTask: MNT-18  Type: maintenance\nScheduled d
+ ate (no time set)\nListing: 3RODING - NEW  / NEW! Private Oasis+King Bed+F
+ ire Pit+Sleeps 6\nReservation: HA-nLEGgob\n\nNotes:\nInspect and repair pr
+ opane fire pit. Guest reports valve leaking when tank opened on back deck.
+  Guest quote: "when I open the tank the valve leaked"\n\nListing in Guesty
+ : https://app.guesty.com/properties/6a8c933de727b00012d2051c/summary\nRese
+ rvation in Guesty: https://app.guesty.com/reservations/6af0b09f7dbcd46582e
+ af4a3/summary
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6b099c90d837194a96e885dc@reliance-guesty-feed
+DTSTAMP:20261214T215419Z
+DTSTART;TZID=America/Chicago:20261127T090656
+DTEND;TZID=America/Chicago:20261127T100656
+SUMMARY:Repair basement bedroom light - 5LOMOND - NEW
+LOCATION:5 Lomond Lane\, Bella Vista\, Arkansas 72715\, United States of Am
+ erica
+DESCRIPTION:Status: confirmed\nTask: MNT-22  Type: maintenance\nListing: 5L
+ OMOND - NEW  / For Families! Lake Views+Sleeps 12+Game Console\nReservatio
+ n: HMSCXDJR49\n\nNotes:\nInspect and repair light. Guest reports basement 
+ bedroom light not working while fan operates. Guest quote: "the basement b
+ edroom light is not working\, while the fan still operates"\n\nListing in 
+ Guesty: https://app.guesty.com/properties/6a8c93246c6535000f08ed65/summary
+ \nReservation in Guesty: https://app.guesty.com/reservations/6aee53d2e1d18
+ 43197f75be7/summary
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6b0f3ff9a1550680ba2d3082@reliance-guesty-feed
+DTSTAMP:20261214T215419Z
+DTSTART;TZID=America/Chicago:20261201T153000
+DTEND;TZID=America/Chicago:20261201T163000
+SUMMARY:Broken items - 5LOMOND - NEW
+LOCATION:5 Lomond Lane\, Bella Vista\, Arkansas 72715\, United States of Am
+ erica
+DESCRIPTION:Status: confirmed\nTask: INS-8  Type: inspection\nListing: 5LOM
+ OND - NEW  / For Families! Lake Views+Sleeps 12+Game Console\n\nNotes:\nbe
+ nch in the master\, closet doors downstairs\, picture frame of rental agre
+ ement\n\nListing in Guesty: https://app.guesty.com/properties/6a8c93246c65
+ 35000f08ed65/summary
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6b11de2cc3fa5b00c31e6c50@reliance-guesty-feed
+DTSTAMP:20261214T215419Z
+DTSTART;TZID=America/Chicago:20261203T151500
+DTEND;TZID=America/Chicago:20261203T161500
+SUMMARY:Pre- Owner Stay Checkin
+DESCRIPTION:Status: confirmed\nTask: INS-10  Type: inspection\n\nNotes:\nOw
+ ner checking in tomorrow\, verify property is ready for them.\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6b13245ba0efb43a9689e51f@reliance-guesty-feed
+DTSTAMP:20261214T215419Z
+DTSTART;TZID=America/Chicago:20261207T080000
+DTEND;TZID=America/Chicago:20261207T090000
+SUMMARY:QUALITY- POST OWNER STAY FIXES - 712THIRD - NEW
+LOCATION:712 Southwest 3rd Street\, Bentonville\, Arkansas 72712\, United S
+ tates of America
+DESCRIPTION:Status: confirmed\nTask: INS-11  Type: inspection\nListing: 712
+ THIRD - NEW  / Walk Downtown | Sauna | Hot Tub\n\nNotes:\nThe following ar
+ e complaints after Heather and Chris's owner stay. We want to make sure al
+ l of this gets taken care of before the next guest checks in. Feel free to
+  have Lillie help you with any of them to knock them out. We will be updat
+ ing the owners as soon as everything is done\, so please take photos and u
+ pload them here as able so that we can then send the owners. \n\nPlease se
+ nd all estimates to Taylor\, as we will get approval from owners before mo
+ ving forward on any of them.\n\nListing in Guesty: https://app.guesty.com/
+ properties/6a8c93180606f50012c535f9/summary
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6b197c1daf347f0fc1e9aaae@reliance-guesty-feed
+DTSTAMP:20261214T215419Z
+DTSTART;TZID=America/Chicago:20261209T100445
+DTEND;TZID=America/Chicago:20261209T110445
+SUMMARY:Repair slid-open window after storm - 52SWANAGE - NEW
+LOCATION:52 Swanage Drive\, Bella Vista\, Arkansas 72715\, United States of
+  America
+DESCRIPTION:Status: confirmed\nTask: MNT-25  Type: maintenance\nListing: 52
+ SWANAGE - NEW  / NEW! Dog Friendly+Lakefront+Sleeps 9+2 King Beds\nReserva
+ tion: HA-cUpv21J\n\nNotes:\nInspect and repair window. Guest reports a win
+ dow slid open during the storm and is too heavy to close\, currently cover
+ ed with a sheet. Guest quote: "one of the windows slid open\, but did not 
+ break. It’s too heavy for me to snap back in"\n\nListing in Guesty: http
+ s://app.guesty.com/properties/6a8c9343831407001303f5dc/summary\nReservatio
+ n in Guesty: https://app.guesty.com/reservations/6b0f3fa62d916410d793338c/
+ summary
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6b20144e8cef17a85e15fe78@reliance-guesty-feed
+DTSTAMP:20261214T215419Z
+DTSTART;TZID=America/Chicago:20261218T090000
+DTEND;TZID=America/Chicago:20261218T100000
+SUMMARY:Owner Arrival QC – 12RIVIERA - NEW (Rogers) – Fri Dec 18\, 2026
+  - 12RIVIERA - NEW
+LOCATION:12 Riviera Drive\, Rogers\, Arkansas 72756\, United States of Amer
+ ica
+DESCRIPTION:Status: confirmed\nTask: INS-90  Type: inspection\nListing: 12R
+ IVIERA - NEW  / NEW! Lake Life + Movie Room + Hot Tub + Sleeps 8\n\nNotes:
+ \nOwner arrival QC: walk through and make sure the property is perfect for
+  the owner\; fix whatever needs fixing. Anything beyond your judgment\, me
+ ssage Taylor. Owner stay\, Kristin & Jeff Moschetti\, arriving Dec 18\, ch
+ eck-in 4:00 PM\, out Dec 21.\n\nListing in Guesty: https://app.guesty.com/
+ properties/6a8c9348f0a9d50014724e81/summary
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6b2014628cef17a85e15fff5@reliance-guesty-feed
+DTSTAMP:20261214T215419Z
+DTSTART;TZID=America/Chicago:20261218T090000
+DTEND;TZID=America/Chicago:20261218T100000
+SUMMARY:Owner Arrival QC – 2801NOTTINGHAM - NEW (Bentonville) – Fri Dec
+  18\, 2026 - 2801NOTTINGHAM - NEW
+LOCATION:2801 Southwest Nottingham Avenue\, Bentonville\, Arkansas 72713\, 
+ United States of America
+DESCRIPTION:Status: confirmed\nTask: INS-91  Type: inspection\nListing: 280
+ 1NOTTINGHAM - NEW  / Family Fun+2 KING Beds+Nerf Wall+Home Gym+Pool\n\nNot
+ es:\nOwner arrival QC: walk through and make sure the property is perfect 
+ for the owner\; fix whatever needs fixing. Anything beyond your judgment\,
+  message Taylor. Owner stay\, Gwen Ngo & Lam Do\, arriving Dec 18\, check-
+ in 4:00 PM\, out Dec 28.\n\nListing in Guesty: https://app.guesty.com/prop
+ erties/6a8c9318e4b164001212b83d/summary
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6b201479ce5b08450da6d5ee@reliance-guesty-feed
+DTSTAMP:20261214T215419Z
+DTSTART;TZID=America/Chicago:20261219T090000
+DTEND;TZID=America/Chicago:20261219T100000
+SUMMARY:Owner Arrival QC – 1102STRATTON- NEW (Rogers) – Sat Dec 19\, 20
+ 26 - 1102STRATTON- NEW
+LOCATION:1102 Stratton Road\, Rogers\, Arkansas 72756\, United States of Am
+ erica
+DESCRIPTION:Status: confirmed\nTask: INS-92  Type: inspection\nListing: 110
+ 2STRATTON- NEW / 5 Acre Farmhouse+Dog Friendly+Game Room+2 King Bed\n\nNot
+ es:\nOwner arrival QC: walk through and make sure the property is perfect 
+ for the owner\; fix whatever needs fixing. Anything beyond your judgment\,
+  message Taylor. Owner stay (owner block)\, Corey Gayer\, arriving Dec 19\
+ , check-in 4:00 PM\, out Dec 20.\n\nListing in Guesty: https://app.guesty.
+ com/properties/6a8c9323fd3983001231f807/summary
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6ad7c3b1914ba80bb715e3bc@reliance-guesty-feed
+DTSTAMP:20261214T215419Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:Inspect sofa stains and garage door - 48LONDON - NEW
+LOCATION:48 London Drive\, Bella Vista\, Arkansas 72715\, United States of 
+ America
+DESCRIPTION:Status: completed\nTask: INS-2  Type: inspection\nScheduled dat
+ e (no time set)\nListing: 48LONDON - NEW  / Bike to OZ Trails Bike Park! S
+ leeps 10 | Cozy 3BR\nReservation: HMQX44QRZE\n\nNotes:\nInspect and repair
+  sofa and garage door. Guest reports sofa very dirty and stained upon arri
+ val\, and garage door off track and won't open. Guest quote: "sofa was ver
+ y dirty and stained" and "garage door is not working it's off track"\n\nLi
+ sting in Guesty: https://app.guesty.com/properties/6a8c932a6c6535000f08ef3
+ 6/summary\nReservation in Guesty: https://app.guesty.com/reservations/6a8c
+ 95621cadfb611c075e81/summary
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
