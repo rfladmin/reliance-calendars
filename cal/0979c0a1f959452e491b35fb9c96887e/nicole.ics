@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:guesty-task-6b1d6625af1b1f257397a58d@reliance-guesty-feed
-DTSTAMP:20261221T180335Z
+DTSTAMP:20261221T205603Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -47,7 +47,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b201778ce5b08450da6decc@reliance-guesty-feed
-DTSTAMP:20261221T180335Z
+DTSTAMP:20261221T205603Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261225
 TRANSP:TRANSPARENT
@@ -70,7 +70,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2419ac6f8c3653666c6d90@reliance-guesty-feed
-DTSTAMP:20261221T180335Z
+DTSTAMP:20261221T205603Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 TRANSP:TRANSPARENT
@@ -92,7 +92,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b099c90d837194a96e885dc@reliance-guesty-feed
-DTSTAMP:20261221T180335Z
+DTSTAMP:20261221T205603Z
 DTSTART;TZID=America/Chicago:20261127T090656
 DTEND;TZID=America/Chicago:20261127T100656
 SUMMARY:Repair basement bedroom light - 5LOMOND - NEW
@@ -110,7 +110,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b0f3ff9a1550680ba2d3082@reliance-guesty-feed
-DTSTAMP:20261221T180335Z
+DTSTAMP:20261221T205603Z
 DTSTART;TZID=America/Chicago:20261201T153000
 DTEND;TZID=America/Chicago:20261201T163000
 SUMMARY:Broken items - 5LOMOND - NEW
@@ -125,7 +125,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b11de2cc3fa5b00c31e6c50@reliance-guesty-feed
-DTSTAMP:20261221T180335Z
+DTSTAMP:20261221T205603Z
 DTSTART;TZID=America/Chicago:20261203T151500
 DTEND;TZID=America/Chicago:20261203T161500
 SUMMARY:Pre- Owner Stay Checkin
@@ -135,7 +135,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b13245ba0efb43a9689e51f@reliance-guesty-feed
-DTSTAMP:20261221T180335Z
+DTSTAMP:20261221T205603Z
 DTSTART;TZID=America/Chicago:20261207T080000
 DTEND;TZID=America/Chicago:20261207T090000
 SUMMARY:QUALITY- POST OWNER STAY FIXES - 712THIRD - NEW
@@ -155,7 +155,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b197c1daf347f0fc1e9aaae@reliance-guesty-feed
-DTSTAMP:20261221T180335Z
+DTSTAMP:20261221T205603Z
 DTSTART;TZID=America/Chicago:20261209T100445
 DTEND;TZID=America/Chicago:20261209T110445
 SUMMARY:Repair slid-open window after storm - 52SWANAGE - NEW
@@ -174,7 +174,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2286bd539688e3262df0e8@reliance-guesty-feed
-DTSTAMP:20261221T180335Z
+DTSTAMP:20261221T205603Z
 DTSTART;TZID=America/Chicago:20261216T080000
 DTEND;TZID=America/Chicago:20261216T090000
 SUMMARY:Restock: 14 Reading Lane – guest amenities\, extra toilet paper\,
@@ -194,7 +194,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2286be86562e7a707c4996@reliance-guesty-feed
-DTSTAMP:20261221T180335Z
+DTSTAMP:20261221T205603Z
 DTSTART;TZID=America/Chicago:20261216T080000
 DTEND;TZID=America/Chicago:20261216T090000
 SUMMARY:Restock: 3269 Dead Horse Mountain Rd – paper towels\, coffee\, so
@@ -221,7 +221,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2528ce9215d282e9cc1e78@reliance-guesty-feed
-DTSTAMP:20261221T180335Z
+DTSTAMP:20261221T205603Z
 DTSTART;TZID=America/Chicago:20261218T080000
 DTEND;TZID=America/Chicago:20261218T090000
 SUMMARY:Restock: 8442 E McNelly Rd - BARN – toilet paper\, paper towels\,
@@ -258,7 +258,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b20144e8cef17a85e15fe78@reliance-guesty-feed
-DTSTAMP:20261221T180335Z
+DTSTAMP:20261221T205603Z
 DTSTART;TZID=America/Chicago:20261218T090000
 DTEND;TZID=America/Chicago:20261218T100000
 SUMMARY:Owner Arrival QC – 12RIVIERA - NEW (Rogers) – Fri Dec 18\, 2026
@@ -276,7 +276,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2014628cef17a85e15fff5@reliance-guesty-feed
-DTSTAMP:20261221T180335Z
+DTSTAMP:20261221T205603Z
 DTSTART;TZID=America/Chicago:20261218T090000
 DTEND;TZID=America/Chicago:20261218T100000
 SUMMARY:Owner Arrival QC – 2801NOTTINGHAM - NEW (Bentonville) – Fri Dec
@@ -294,7 +294,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b201479ce5b08450da6d5ee@reliance-guesty-feed
-DTSTAMP:20261221T180335Z
+DTSTAMP:20261221T205603Z
 DTSTART;TZID=America/Chicago:20261219T090000
 DTEND;TZID=America/Chicago:20261219T100000
 SUMMARY:Owner Arrival QC – 1102STRATTON- NEW (Rogers) – Sat Dec 19\, 20
@@ -312,7 +312,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b291e2c2d9e1b3f78c1a9c6@reliance-guesty-feed
-DTSTAMP:20261221T180335Z
+DTSTAMP:20261221T205603Z
 DTSTART;TZID=America/Chicago:20261221T080000
 DTEND;TZID=America/Chicago:20261221T090000
 SUMMARY:Restock: 712 SW 3rd St – tea bags\, guest amenities - 712THIRD - 
@@ -330,7 +330,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b291e2e2d9e1b3f78c1a9e4@reliance-guesty-feed
-DTSTAMP:20261221T180335Z
+DTSTAMP:20261221T205603Z
 DTSTART;TZID=America/Chicago:20261221T080000
 DTEND;TZID=America/Chicago:20261221T090000
 SUMMARY:Restock: 5 Lomond Ln – creamers\, dryer sheets\, bleach\, salt & 
@@ -357,7 +357,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b291e2f04145fdc427f0de0@reliance-guesty-feed
-DTSTAMP:20261221T180335Z
+DTSTAMP:20261221T205603Z
 DTSTART;TZID=America/Chicago:20261221T080000
 DTEND;TZID=America/Chicago:20261221T090000
 SUMMARY:Restock: 1102 Stratton Rd – all inventory items\, guest amenities
@@ -412,27 +412,43 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2945a353c3e1a036edc878@reliance-guesty-feed
-DTSTAMP:20261221T180335Z
+DTSTAMP:20261221T205603Z
 DTSTART;TZID=America/Chicago:20261221T092835
 DTEND;TZID=America/Chicago:20261221T102835
 SUMMARY:Repair unresponsive heater control pad - 712THIRD - NEW
 LOCATION:712 Southwest 3rd Street\, Bentonville\, Arkansas 72712\, United S
  tates of America
-DESCRIPTION:Status: pending\nTask: MNT-49  Type: maintenance\nListing: 712T
- HIRD - NEW  / Walk Downtown | Sauna | Hot Tub\nReservation: HM24MBJKJR\n\n
- Notes:\nInspect and repair heater control pad. Guest reports pad does not 
- respond to touch\, lighting shows 100% sometimes and 00% other times\, no 
- way to adjust. Guest already reset the red breaker button on the heater wi
- th no change. Guest quote: "The pad doesn't respond to pressing any part o
- f it\, other than that sometimes 100% showed when you push 'lighting'"\n\n
- Listing in Guesty: https://app.guesty.com/properties/6a8c93180606f50012c53
- 5f9/summary\nReservation in Guesty: https://app.guesty.com/reservations/6a
- 8c94b6ca62fe1ff81b8f7e/summary
+DESCRIPTION:Status: completed\nTask: MNT-49  Type: maintenance\nListing: 71
+ 2THIRD - NEW  / Walk Downtown | Sauna | Hot Tub\nReservation: HM24MBJKJR\n
+ \nNotes:\nInspect and repair heater control pad. Guest reports pad does no
+ t respond to touch\, lighting shows 100% sometimes and 00% other times\, n
+ o way to adjust. Guest already reset the red breaker button on the heater 
+ with no change. Guest quote: "The pad doesn't respond to pressing any part
+  of it\, other than that sometimes 100% showed when you push 'lighting'"\n
+ \nListing in Guesty: https://app.guesty.com/properties/6a8c93180606f50012c
+ 535f9/summary\nReservation in Guesty: https://app.guesty.com/reservations/
+ 6a8c94b6ca62fe1ff81b8f7e/summary
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6b2982b5b41e6b6421319ace@reliance-guesty-feed
+DTSTAMP:20261221T205603Z
+DTSTART;TZID=America/Chicago:20261227T090000
+DTEND;TZID=America/Chicago:20261227T100000
+SUMMARY:Owner Arrival QC - 68HOPE - Dec 27\, 2026 - 68HOPE - NEW
+LOCATION:68 Hope Drive\, Bella Vista\, Arkansas 72715\, United States of Am
+ erica
+DESCRIPTION:Status: pending\nTask: INS-94  Type: inspection\nListing: 68HOP
+ E - NEW  / NEW! Bike from the backyard Trail! Sleeps 9+\n\nNotes:\nOwner: 
+ Jantzen Claybaugh\nCI: Dec. 27-31\,2026. | 4PM\n\nWalk through the whole p
+ roperty and make sure it is perfect for the owner. Fix whatever needs fixi
+ ng before they arrive.\n\nListing in Guesty: https://app.guesty.com/proper
+ ties/6a8c934ae727b00012d2070e/summary
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6ad7c3b1914ba80bb715e3bc@reliance-guesty-feed
-DTSTAMP:20261221T180335Z
+DTSTAMP:20261221T205603Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 TRANSP:TRANSPARENT
