@@ -1,0 +1,225 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Reliance Property Management//Guesty Tasks Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Guesty Tasks - Lillie Krenzin
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT3H
+X-PUBLISHED-TTL:PT3H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:guesty-task-6b1a84ef5fef61018b98eac1@reliance-guesty-feed
+DTSTAMP:20261222T152033Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:Lock/Camera Issue - 3BROOKHAVEN- NEW
+LOCATION:3 Brookhaven Court\, Bentonville\, Arkansas 72712\, United States 
+ of America
+DESCRIPTION:Status: completed\nTask: MNT-29  Type: maintenance\nWindow: can
+  start after Thu Dec 10 08:00 AM CT to must finish before Thu Dec 17 05:00
+  PM CT\nListing: 3BROOKHAVEN- NEW / Cozy Dntwn Bentonville Home+King Bed+O
+ utdoor Oasis\n\nNotes:\nRing camera is offline. Check the battery and the 
+ wifi connection\, then confirm the camera is back online.\n\nListing in Gu
+ esty: https://app.guesty.com/properties/6a8c9312429ee00011cb2fcb/summary
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6b1a84dd10438c2d1ab5cb2a@reliance-guesty-feed
+DTSTAMP:20261222T152033Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:Lock/Camera Issue - 712THIRD - NEW
+LOCATION:712 Southwest 3rd Street\, Bentonville\, Arkansas 72712\, United S
+ tates of America
+DESCRIPTION:Status: completed\nTask: MNT-28  Type: maintenance\nWindow: can
+  start after Thu Dec 10 08:00 AM CT to must finish before Thu Dec 17 05:00
+  PM CT\nListing: 712THIRD - NEW  / Walk Downtown | Sauna | Hot Tub\n\nNote
+ s:\nRing camera battery at 25%. Replace or recharge the battery and confir
+ m the camera is back online.\n\nListing in Guesty: https://app.guesty.com/
+ properties/6a8c93180606f50012c535f9/summary
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6b1a84cb10438c2d1ab5cb0d@reliance-guesty-feed
+DTSTAMP:20261222T152033Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:Lock/Camera Issue - 57FAIRWAY - NEW
+LOCATION:57 Fairway Drive\, Bella Vista\, Arkansas 72714\, United States of
+  America
+DESCRIPTION:Status: completed\nTask: MNT-27  Type: maintenance\nWindow: can
+  start after Thu Dec 10 08:00 AM CT to must finish before Thu Dec 17 05:00
+  PM CT\nListing: 57FAIRWAY - NEW  / Golf & Nature Escape+Sleeps 6+Secure M
+ TB Storage\n\nNotes:\nTwo Ring cameras low: front door at 25%\, driveway a
+ t 19%. Replace or recharge both batteries and confirm they're back online.
+ \n\nListing in Guesty: https://app.guesty.com/properties/6a8c9335f0a9d5001
+ 4724ae0/summary
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6b21de3619eb99bcced9929f@reliance-guesty-feed
+DTSTAMP:20261222T152033Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:LANCASTER| LOCK BATTERY - 22% - 63LANCASTER - NEW
+LOCATION:63 Lancaster Drive\, Bella Vista\, Arkansas 72715\, United States 
+ of America
+DESCRIPTION:Status: completed\nTask: MNT-40  Type: maintenance\nWindow: can
+  start after Tue Dec 15 06:30 PM CT to must finish before Sun Dec 20 06:30
+  PM CT\nListing: 63LANCASTER - NEW  / NEW! Summer On the Lake+Infrared Sau
+ na+Game Room\n\nListing in Guesty: https://app.guesty.com/properties/6a8c9
+ 33be727b00012d203ad/summary
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6b1b4c8e00b5d0371b3fb60f@reliance-guesty-feed
+DTSTAMP:20261222T152033Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+TRANSP:TRANSPARENT
+SUMMARY:12RIVIERA - NEW | Lock - offline - 12RIVIERA - NEW
+LOCATION:12 Riviera Drive\, Rogers\, Arkansas 72756\, United States of Amer
+ ica
+DESCRIPTION:Status: completed\nTask: RNR-10-3  Type: runner\nWindow: can st
+ art after Sat Dec 12 07:00 PM CT to must finish before Sat Dec 12 07:00 PM
+  CT\nListing: 12RIVIERA - NEW  / NEW! Lake Life + Movie Room + Hot Tub + S
+ leeps 8\n\nNotes:\nRiviera - offline\n\nListing in Guesty: https://app.gue
+ sty.com/properties/6a8c9348f0a9d50014724e81/summary
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6b1a85017421c025229cdd9f@reliance-guesty-feed
+DTSTAMP:20261222T152033Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:Camera Issue - 12RIVIERA - NEW
+LOCATION:12 Riviera Drive\, Rogers\, Arkansas 72756\, United States of Amer
+ ica
+DESCRIPTION:Status: confirmed\nTask: MNT-30  Type: maintenance\nWindow: can
+  start after Thu Dec 10 08:00 AM CT to must finish before Thu Dec 17 05:00
+  PM CT\nListing: 12RIVIERA - NEW  / NEW! Lake Life + Movie Room + Hot Tub 
+ + Sleeps 8\n\nNotes:\nSmart lock is offline. Check the batteries and the w
+ ifi connection\, then confirm the lock is back online.\n\nListing in Guest
+ y: https://app.guesty.com/properties/6a8c9348f0a9d50014724e81/summary
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6b1a8513b2db449a2e7143e1@reliance-guesty-feed
+DTSTAMP:20261222T152033Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:Lock/Camera Issue - 2105NINTH - NEW
+LOCATION:2105 Southeast 9th Street\, Bentonville\, Arkansas 72712\, United 
+ States of America
+DESCRIPTION:Status: confirmed\nTask: MNT-31  Type: maintenance\nWindow: can
+  start after Thu Dec 10 08:00 AM CT to must finish before Thu Dec 17 05:00
+  PM CT\nListing: 2105NINTH - NEW  / Cozy 2BR+Central to Everything+Sleeps 
+ 6+Grill\n\nNotes:\nSmart lock is offline. Check the batteries and the wifi
+  connection\, then confirm the lock is back online.\n\nListing in Guesty: 
+ https://app.guesty.com/properties/6a8c932718624f0011bcbc32/summary
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6b1a84b99f4ffa226de47f12@reliance-guesty-feed
+DTSTAMP:20261222T152033Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:Camera Issue - 48LONDON - NEW
+LOCATION:48 London Drive\, Bella Vista\, Arkansas 72715\, United States of 
+ America
+DESCRIPTION:Status: in progress\nTask: MNT-26  Type: maintenance\nWindow: c
+ an start after Thu Dec 10 08:00 AM CT to must finish before Thu Dec 17 05:
+ 00 PM CT\nListing: 48LONDON - NEW  / Bike to OZ Trails Bike Park! Sleeps 1
+ 0 | Cozy 3BR\n\nNotes:\nRing camera battery at 2%. Replace or recharge the
+  battery and confirm the camera is back online.\n\nListing in Guesty: http
+ s://app.guesty.com/properties/6a8c932a6c6535000f08ef36/summary
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6b1b4c8e00b5d0371b3fb60d@reliance-guesty-feed
+DTSTAMP:20261222T152033Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+TRANSP:TRANSPARENT
+SUMMARY:2105NINTH - NEW | Lock - offline - 2105NINTH - NEW
+LOCATION:2105 Southeast 9th Street\, Bentonville\, Arkansas 72712\, United 
+ States of America
+DESCRIPTION:Status: pending\nTask: RNR-10-1  Type: runner\nWindow: can star
+ t after Sat Dec 12 07:00 PM CT to must finish before Sat Dec 12 07:00 PM C
+ T\nListing: 2105NINTH - NEW  / Cozy 2BR+Central to Everything+Sleeps 6+Gri
+ ll\n\nNotes:\nNinth - offline\n\nListing in Guesty: https://app.guesty.com
+ /properties/6a8c932718624f0011bcbc32/summary
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6b2337f6d49b784416df3e31@reliance-guesty-feed
+DTSTAMP:20261222T152033Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:PURFLEET | LOCK BATTERY - 44% - 17PURFLEET - NEW
+LOCATION:17 Purfleet Drive\, Bella Vista\, Arkansas 72715\, United States o
+ f America
+DESCRIPTION:Status: pending\nTask: MNT-42  Type: maintenance\nWindow: can s
+ tart after Wed Dec 16 07:15 PM CT to must finish before Sun Dec 20 07:15 P
+ M CT\nListing: 17PURFLEET - NEW  / KING Bed+Cozy Farmhouse Cottage+Close t
+ o Trails\n\nListing in Guesty: https://app.guesty.com/properties/6a8c9330f
+ 0a9d500147247e7/summary
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6b1c7e823c785a9ca2482966@reliance-guesty-feed
+DTSTAMP:20261222T152033Z
+DTSTART;TZID=America/Chicago:20261211T164500
+DTEND;TZID=America/Chicago:20261211T174500
+SUMMARY:STARNES |  LOCK BATTERY - 46%
+DESCRIPTION:Status: completed\nTask: RNR-2  Type: runner\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6b1f34dd49d2b60c0a93164c@reliance-guesty-feed
+DTSTAMP:20261222T152033Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+TRANSP:TRANSPARENT
+SUMMARY:NOTTINGHAM | LOCK BATTERY - 43%
+DESCRIPTION:Status: completed\nTask: RNR-5  Type: runner\nScheduled date (n
+ o time set)\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6b20488b96f6b3d71c7a29a6@reliance-guesty-feed
+DTSTAMP:20261222T152033Z
+DTSTART;TZID=America/Chicago:20261215T134500
+DTEND;TZID=America/Chicago:20261215T144500
+SUMMARY:Swanage deck work check
+DESCRIPTION:Status: confirmed\nTask: MNT-37  Type: maintenance\n\nNotes:\nC
+ heck deck work and send photos to Taylor-Owner\n
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
