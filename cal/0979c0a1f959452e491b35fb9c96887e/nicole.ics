@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:guesty-task-6b1d6625af1b1f257397a58d@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -47,7 +47,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2419ac6f8c3653666c6d90@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 TRANSP:TRANSPARENT
@@ -70,7 +70,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b201778ce5b08450da6decc@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261225
 TRANSP:TRANSPARENT
@@ -93,7 +93,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b0f3ff9a1550680ba2d3082@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261201T153000
 DTEND;TZID=America/Chicago:20261201T163000
 SUMMARY:Broken items - 5LOMOND - NEW
@@ -108,7 +108,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b11de2cc3fa5b00c31e6c50@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261203T151500
 DTEND;TZID=America/Chicago:20261203T161500
 SUMMARY:Pre- Owner Stay Checkin
@@ -118,7 +118,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b13245ba0efb43a9689e51f@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261207T080000
 DTEND;TZID=America/Chicago:20261207T090000
 SUMMARY:QUALITY- POST OWNER STAY FIXES - 712THIRD - NEW
@@ -138,7 +138,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b197c1daf347f0fc1e9aaae@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261209T100445
 DTEND;TZID=America/Chicago:20261209T110445
 SUMMARY:Repair slid-open window after storm - 52SWANAGE - NEW
@@ -157,27 +157,27 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2286bd539688e3262df0e8@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261216T080000
 DTEND;TZID=America/Chicago:20261216T090000
 SUMMARY:Restock: 14 Reading Lane – guest amenities\, extra toilet paper\,
   small trash bags\, bleach - 14READING - NEW
 LOCATION:14 Reading Lane\, 72714 Bella Vista\, United States of America
-DESCRIPTION:Status: pending\nTask: INV-2  Type: inventory\nListing: 14READI
- NG - NEW / NEW! Bike Back40+Hot Tub+2 KING+Sleeps 9\n\nNotes:\nFrom Everyd
- ay RE-Set completed Dec 15\, 2026 by Debra Patton.\n- Guest amenities need
-  to be restocked: YES (reported by Debra Patton). No specific amenity was 
- named\, and no issue was filed.\n- Bathroom 2: no extra roll of toilet pap
- er in the cabinet (reported by Debra Patton).\n- Inventory needing restock
- : small size trash bags (reported by Debra Patton).\n- Inventory needing r
- estock: bleach (reported by Debra Patton).\n- Breezeway task: https://app.
- breezeway.io/task/180612592\n\nListing in Guesty: https://app.guesty.com/p
- roperties/6ada6fb9677d5a0030be7ed4/summary
-STATUS:TENTATIVE
+DESCRIPTION:Status: confirmed\nTask: INV-2  Type: inventory\nListing: 14REA
+ DING - NEW / NEW! Bike Back40+Hot Tub+2 KING+Sleeps 9\n\nNotes:\nFrom Ever
+ yday RE-Set completed Dec 15\, 2026 by Debra Patton.\n- Guest amenities ne
+ ed to be restocked: YES (reported by Debra Patton). No specific amenity wa
+ s named\, and no issue was filed.\n- Bathroom 2: no extra roll of toilet p
+ aper in the cabinet (reported by Debra Patton).\n- Inventory needing resto
+ ck: small size trash bags (reported by Debra Patton).\n- Inventory needing
+  restock: bleach (reported by Debra Patton).\n- Breezeway task: https://ap
+ p.breezeway.io/task/180612592\n\nListing in Guesty: https://app.guesty.com
+ /properties/6ada6fb9677d5a0030be7ed4/summary
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2286be86562e7a707c4996@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261216T080000
 DTEND;TZID=America/Chicago:20261216T090000
 SUMMARY:Restock: 3269 Dead Horse Mountain Rd – paper towels\, coffee\, so
@@ -185,63 +185,63 @@ SUMMARY:Restock: 3269 Dead Horse Mountain Rd – paper towels\, coffee\, so
  3269HORSE - NEW
 LOCATION:3269 Dead Horse Mountain Road\, Fayetteville\, Arkansas 72701\, Un
  ited States of America
-DESCRIPTION:Status: pending\nTask: INV-3  Type: inventory\nListing: 3269HOR
- SE - NEW  / NEW! Pool+Hot Tub+Dogs OK! Game Room\n\nNotes:\nFrom Everyday 
- RE-Set completed Dec 15\, 2026 by Katrina Ingraham.\n- Inventory needing r
- estock: paper towels (reported by Katrina Ingraham).\n- Inventory needing 
- restock: coffee grounds (reported by Katrina Ingraham).\n- Inventory needi
- ng restock: hand soap (reported by Katrina Ingraham).\n- Inventory needing
-  restock: conditioner (reported by Katrina Ingraham).\n- Inventory needing
-  restock: bleach (reported by Katrina Ingraham).\n- Inventory needing rest
- ock: all purpose cleaner (reported by Katrina Ingraham).\n- Inventory need
- ing restock: stain remover (reported by Katrina Ingraham).\n- Dish sponge 
- needs replaced: YES (reported by Katrina Ingraham).\n- Supplies needed: Wi
- ndex mopping solution (reported by Katrina Ingraham).\n- Cleaner note: "We
-  have enough supplies for incoming guests" (Katrina Ingraham).\n- Breezewa
- y task: https://app.breezeway.io/task/175726529\n\nListing in Guesty: http
- s://app.guesty.com/properties/6a8c934dc666c80010fd6717/summary
-STATUS:TENTATIVE
+DESCRIPTION:Status: confirmed\nTask: INV-3  Type: inventory\nListing: 3269H
+ ORSE - NEW  / NEW! Pool+Hot Tub+Dogs OK! Game Room\n\nNotes:\nFrom Everyda
+ y RE-Set completed Dec 15\, 2026 by Katrina Ingraham.\n- Inventory needing
+  restock: paper towels (reported by Katrina Ingraham).\n- Inventory needin
+ g restock: coffee grounds (reported by Katrina Ingraham).\n- Inventory nee
+ ding restock: hand soap (reported by Katrina Ingraham).\n- Inventory needi
+ ng restock: conditioner (reported by Katrina Ingraham).\n- Inventory needi
+ ng restock: bleach (reported by Katrina Ingraham).\n- Inventory needing re
+ stock: all purpose cleaner (reported by Katrina Ingraham).\n- Inventory ne
+ eding restock: stain remover (reported by Katrina Ingraham).\n- Dish spong
+ e needs replaced: YES (reported by Katrina Ingraham).\n- Supplies needed: 
+ Windex mopping solution (reported by Katrina Ingraham).\n- Cleaner note: "
+ We have enough supplies for incoming guests" (Katrina Ingraham).\n- Breeze
+ way task: https://app.breezeway.io/task/175726529\n\nListing in Guesty: ht
+ tps://app.guesty.com/properties/6a8c934dc666c80010fd6717/summary
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2528ce9215d282e9cc1e78@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261218T080000
 DTEND;TZID=America/Chicago:20261218T090000
 SUMMARY:Restock: 8442 E McNelly Rd - BARN – toilet paper\, paper towels\,
   guest amenities\, soap\, cleaning supplies\, batteries\, mop & bucket\, S
  wiffer pads - 8442 E McNelly Rd - BARN
 LOCATION:8442 E McNelly Rd\, Bentonville\, AR 72712\, USA
-DESCRIPTION:Status: pending\nTask: INV-4  Type: inventory\nListing: 8442 E 
- McNelly Rd - BARN / HGTV Fixer2Fab Adventure Barn ~ MTN Bike Trails!\n\nNo
- tes:\n- Toilet paper (inventory marked YES\, needs restocking) – reporte
- d by Rachel Hale – https://app.breezeway.io/task/181610157\n- Paper towe
- ls (inventory marked YES\, needs restocking) – reported by Rachel Hale 
- – https://app.breezeway.io/task/181610157\n- Sugar (inventory marked YES
- \, needs restocking) – reported by Rachel Hale – https://app.breezeway
- .io/task/181610157\n- Small trash bags (inventory marked YES\, needs resto
- cking) – reported by Rachel Hale – https://app.breezeway.io/task/18161
- 0157\n- Shampoo (inventory marked YES\, needs restocking) – reported by 
- Rachel Hale – https://app.breezeway.io/task/181610157\n- Conditioner (in
- ventory marked YES\, needs restocking) – reported by Rachel Hale – htt
- ps://app.breezeway.io/task/181610157\n- Body wash (inventory marked YES\, 
- needs restocking) – reported by Rachel Hale – https://app.breezeway.io
- /task/181610157\n- Bleach (inventory marked YES\, needs restocking) – re
- ported by Rachel Hale – https://app.breezeway.io/task/181610157\n- All p
- urpose cleaner (inventory marked YES\, needs restocking) – reported by R
- achel Hale – https://app.breezeway.io/task/181610157\n- Batteries (Suppl
- ies needed) – reported by Rachel Hale – https://app.breezeway.io/task/
- 181610157\n- Mop and bucket and Swiffer pads (field note) – reported by 
- Rachel Hale – https://app.breezeway.io/task/181610157\n- Soap containers
-  need to be filled (Bathroom requirement answered YES) – reported by Rac
- hel Hale – https://app.breezeway.io/task/181610157\n- Guest amenities ne
- ed to be re-stocked (Kitchen requirement answered YES) – reported by Rac
- hel Hale – https://app.breezeway.io/task/181610157\n\nListing in Guesty:
-  https://app.guesty.com/properties/6b21a2cb0ea2f10012c6c736/summary
-STATUS:TENTATIVE
+DESCRIPTION:Status: confirmed\nTask: INV-4  Type: inventory\nListing: 8442 
+ E McNelly Rd - BARN / HGTV Fixer2Fab Adventure Barn ~ MTN Bike Trails!\n\n
+ Notes:\n- Toilet paper (inventory marked YES\, needs restocking) – repor
+ ted by Rachel Hale – https://app.breezeway.io/task/181610157\n- Paper to
+ wels (inventory marked YES\, needs restocking) – reported by Rachel Hale
+  – https://app.breezeway.io/task/181610157\n- Sugar (inventory marked YE
+ S\, needs restocking) – reported by Rachel Hale – https://app.breezewa
+ y.io/task/181610157\n- Small trash bags (inventory marked YES\, needs rest
+ ocking) – reported by Rachel Hale – https://app.breezeway.io/task/1816
+ 10157\n- Shampoo (inventory marked YES\, needs restocking) – reported by
+  Rachel Hale – https://app.breezeway.io/task/181610157\n- Conditioner (i
+ nventory marked YES\, needs restocking) – reported by Rachel Hale – ht
+ tps://app.breezeway.io/task/181610157\n- Body wash (inventory marked YES\,
+  needs restocking) – reported by Rachel Hale – https://app.breezeway.i
+ o/task/181610157\n- Bleach (inventory marked YES\, needs restocking) – r
+ eported by Rachel Hale – https://app.breezeway.io/task/181610157\n- All 
+ purpose cleaner (inventory marked YES\, needs restocking) – reported by 
+ Rachel Hale – https://app.breezeway.io/task/181610157\n- Batteries (Supp
+ lies needed) – reported by Rachel Hale – https://app.breezeway.io/task
+ /181610157\n- Mop and bucket and Swiffer pads (field note) – reported by
+  Rachel Hale – https://app.breezeway.io/task/181610157\n- Soap container
+ s need to be filled (Bathroom requirement answered YES) – reported by Ra
+ chel Hale – https://app.breezeway.io/task/181610157\n- Guest amenities n
+ eed to be re-stocked (Kitchen requirement answered YES) – reported by Ra
+ chel Hale – https://app.breezeway.io/task/181610157\n\nListing in Guesty
+ : https://app.guesty.com/properties/6b21a2cb0ea2f10012c6c736/summary
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b20144e8cef17a85e15fe78@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261218T090000
 DTEND;TZID=America/Chicago:20261218T100000
 SUMMARY:Owner Arrival QC – 12RIVIERA - NEW (Rogers) – Fri Dec 18\, 2026
@@ -259,7 +259,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2014628cef17a85e15fff5@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261218T090000
 DTEND;TZID=America/Chicago:20261218T100000
 SUMMARY:Owner Arrival QC – 2801NOTTINGHAM - NEW (Bentonville) – Fri Dec
@@ -277,7 +277,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b201479ce5b08450da6d5ee@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261219T090000
 DTEND;TZID=America/Chicago:20261219T100000
 SUMMARY:Owner Arrival QC – 1102STRATTON- NEW (Rogers) – Sat Dec 19\, 20
@@ -295,107 +295,107 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b291e2c2d9e1b3f78c1a9c6@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261221T080000
 DTEND;TZID=America/Chicago:20261221T090000
 SUMMARY:Restock: 712 SW 3rd St – tea bags\, guest amenities - 712THIRD - 
  NEW
 LOCATION:712 Southwest 3rd Street\, Bentonville\, Arkansas 72712\, United S
  tates of America
-DESCRIPTION:Status: pending\nTask: INV-5  Type: inventory\nListing: 712THIR
- D - NEW  / Walk Downtown | Sauna | Hot Tub\n\nNotes:\n- Tea bags ("Supplie
- s needed" field) – reported by Rachel Hale – https://app.breezeway.io/
- task/180905480\n- Guest amenities need to be re-stocked (requirement answe
- red YES) – reported by Rachel Hale – https://app.breezeway.io/task/180
- 905480\n\nListing in Guesty: https://app.guesty.com/properties/6a8c9318060
- 6f50012c535f9/summary
-STATUS:TENTATIVE
+DESCRIPTION:Status: confirmed\nTask: INV-5  Type: inventory\nListing: 712TH
+ IRD - NEW  / Walk Downtown | Sauna | Hot Tub\n\nNotes:\n- Tea bags ("Suppl
+ ies needed" field) – reported by Rachel Hale – https://app.breezeway.i
+ o/task/180905480\n- Guest amenities need to be re-stocked (requirement ans
+ wered YES) – reported by Rachel Hale – https://app.breezeway.io/task/1
+ 80905480\n\nListing in Guesty: https://app.guesty.com/properties/6a8c93180
+ 606f50012c535f9/summary
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b291e2e2d9e1b3f78c1a9e4@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261221T080000
 DTEND;TZID=America/Chicago:20261221T090000
 SUMMARY:Restock: 5 Lomond Ln – creamers\, dryer sheets\, bleach\, salt & 
  pepper\, amenities\, soap\, sponge - 5LOMOND - NEW
 LOCATION:5 Lomond Lane\, Bella Vista\, Arkansas 72715\, United States of Am
  erica
-DESCRIPTION:Status: pending\nTask: INV-6  Type: inventory\nListing: 5LOMOND
-  - NEW  / For Families! Lake Views+Sleeps 12+Game Console\n\nNotes:\n- Cof
- fee creamers (inventory marked YES\, needs restocking) – reported by Lau
- ra Charron – https://app.breezeway.io/task/181023451\n- Dryer sheets (in
- ventory marked YES\, needs restocking) – reported by Laura Charron – h
- ttps://app.breezeway.io/task/181023451\n- Bleach (inventory marked YES\, n
- eeds restocking) – reported by Laura Charron – https://app.breezeway.i
- o/task/181023451\n- Salt and pepper ("Supplies needed" field) – reported
-  by Laura Charron – https://app.breezeway.io/task/181023451\n- Guest ame
- nities need to be re-stocked (requirement answered YES) – reported by La
- ura Charron – https://app.breezeway.io/task/181023451\n- Soap containers
-  need to be filled\, bathrooms 1–3 (requirement answered YES) – report
- ed by Laura Charron – https://app.breezeway.io/task/181023451\n- Dish sp
- onge needs replaced (requirement answered YES) – reported by Laura Charr
- on – https://app.breezeway.io/task/181023451\n\nListing in Guesty: https
- ://app.guesty.com/properties/6a8c93246c6535000f08ed65/summary
-STATUS:TENTATIVE
+DESCRIPTION:Status: confirmed\nTask: INV-6  Type: inventory\nListing: 5LOMO
+ ND - NEW  / For Families! Lake Views+Sleeps 12+Game Console\n\nNotes:\n- C
+ offee creamers (inventory marked YES\, needs restocking) – reported by L
+ aura Charron – https://app.breezeway.io/task/181023451\n- Dryer sheets (
+ inventory marked YES\, needs restocking) – reported by Laura Charron –
+  https://app.breezeway.io/task/181023451\n- Bleach (inventory marked YES\,
+  needs restocking) – reported by Laura Charron – https://app.breezeway
+ .io/task/181023451\n- Salt and pepper ("Supplies needed" field) – report
+ ed by Laura Charron – https://app.breezeway.io/task/181023451\n- Guest a
+ menities need to be re-stocked (requirement answered YES) – reported by 
+ Laura Charron – https://app.breezeway.io/task/181023451\n- Soap containe
+ rs need to be filled\, bathrooms 1–3 (requirement answered YES) – repo
+ rted by Laura Charron – https://app.breezeway.io/task/181023451\n- Dish 
+ sponge needs replaced (requirement answered YES) – reported by Laura Cha
+ rron – https://app.breezeway.io/task/181023451\n\nListing in Guesty: htt
+ ps://app.guesty.com/properties/6a8c93246c6535000f08ed65/summary
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b291e2f04145fdc427f0de0@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261221T080000
 DTEND;TZID=America/Chicago:20261221T090000
 SUMMARY:Restock: 1102 Stratton Rd – all inventory items\, guest amenities
  \, dish sponge - 1102STRATTON- NEW
 LOCATION:1102 Stratton Road\, Rogers\, Arkansas 72756\, United States of Am
  erica
-DESCRIPTION:Status: pending\nTask: INV-7  Type: inventory\nListing: 1102STR
- ATTON- NEW / 5 Acre Farmhouse+Dog Friendly+Game Room+2 King Bed\n\nNotes:\
- n- Toilet paper (inventory marked YES\, needs restocking) – reported by 
- Ashley Kalberloh – https://app.breezeway.io/task/182043645\n- Paper towe
- ls (inventory marked YES\, needs restocking) – reported by Ashley Kalber
- loh – https://app.breezeway.io/task/182043645\n- Dishwasher pods (invent
- ory marked YES\, needs restocking) – reported by Ashley Kalberloh – ht
- tps://app.breezeway.io/task/182043645\n- Coffee pods (inventory marked YES
- \, needs restocking) – reported by Ashley Kalberloh – https://app.bree
- zeway.io/task/182043645\n- Coffee creamers (inventory marked YES\, needs r
- estocking) – reported by Ashley Kalberloh – https://app.breezeway.io/t
- ask/182043645\n- Coffee grounds (inventory marked YES\, needs restocking) 
- – reported by Ashley Kalberloh – https://app.breezeway.io/task/1820436
- 45\n- Sugar (inventory marked YES\, needs restocking) – reported by Ashl
- ey Kalberloh – https://app.breezeway.io/task/182043645\n- Dish soap (inv
- entory marked YES\, needs restocking) – reported by Ashley Kalberloh –
-  https://app.breezeway.io/task/182043645\n- Sponges (inventory marked YES\
- , needs restocking) – reported by Ashley Kalberloh – https://app.breez
- eway.io/task/182043645\n- Full size trash bags (inventory marked YES\, nee
- ds restocking) – reported by Ashley Kalberloh – https://app.breezeway.
- io/task/182043645\n- Small size trash bags (inventory marked YES\, needs r
- estocking) – reported by Ashley Kalberloh – https://app.breezeway.io/t
- ask/182043645\n- Laundry pods (inventory marked YES\, needs restocking) 
- – reported by Ashley Kalberloh – https://app.breezeway.io/task/1820436
- 45\n- Dryer sheets (inventory marked YES\, needs restocking) – reported 
- by Ashley Kalberloh – https://app.breezeway.io/task/182043645\n- Handsoa
- p (inventory marked YES\, needs restocking) – reported by Ashley Kalberl
- oh – https://app.breezeway.io/task/182043645\n- Shampoo (inventory marke
- d YES\, needs restocking) – reported by Ashley Kalberloh – https://app
- .breezeway.io/task/182043645\n- Conditioner (inventory marked YES\, needs 
- restocking) – reported by Ashley Kalberloh – https://app.breezeway.io/
- task/182043645\n- Body wash (inventory marked YES\, needs restocking) – 
- reported by Ashley Kalberloh – https://app.breezeway.io/task/182043645\n
- - Bleach (inventory marked YES\, needs restocking) – reported by Ashley 
- Kalberloh – https://app.breezeway.io/task/182043645\n- All purpose clean
- er (inventory marked YES\, needs restocking) – reported by Ashley Kalber
- loh – https://app.breezeway.io/task/182043645\n- Stain remover (inventor
- y marked YES\, needs restocking) – reported by Ashley Kalberloh – http
- s://app.breezeway.io/task/182043645\n- Guest amenities need to be re-stock
- ed (requirement answered YES) – reported by Ashley Kalberloh – https:/
- /app.breezeway.io/task/182043645\n- Dish sponge needs replaced (requiremen
- t answered YES) – reported by Ashley Kalberloh – https://app.breezeway
- .io/task/182043645\n\nListing in Guesty: https://app.guesty.com/properties
- /6a8c9323fd3983001231f807/summary
-STATUS:TENTATIVE
+DESCRIPTION:Status: confirmed\nTask: INV-7  Type: inventory\nListing: 1102S
+ TRATTON- NEW / 5 Acre Farmhouse+Dog Friendly+Game Room+2 King Bed\n\nNotes
+ :\n- Toilet paper (inventory marked YES\, needs restocking) – reported b
+ y Ashley Kalberloh – https://app.breezeway.io/task/182043645\n- Paper to
+ wels (inventory marked YES\, needs restocking) – reported by Ashley Kalb
+ erloh – https://app.breezeway.io/task/182043645\n- Dishwasher pods (inve
+ ntory marked YES\, needs restocking) – reported by Ashley Kalberloh – 
+ https://app.breezeway.io/task/182043645\n- Coffee pods (inventory marked Y
+ ES\, needs restocking) – reported by Ashley Kalberloh – https://app.br
+ eezeway.io/task/182043645\n- Coffee creamers (inventory marked YES\, needs
+  restocking) – reported by Ashley Kalberloh – https://app.breezeway.io
+ /task/182043645\n- Coffee grounds (inventory marked YES\, needs restocking
+ ) – reported by Ashley Kalberloh – https://app.breezeway.io/task/18204
+ 3645\n- Sugar (inventory marked YES\, needs restocking) – reported by As
+ hley Kalberloh – https://app.breezeway.io/task/182043645\n- Dish soap (i
+ nventory marked YES\, needs restocking) – reported by Ashley Kalberloh 
+ – https://app.breezeway.io/task/182043645\n- Sponges (inventory marked Y
+ ES\, needs restocking) – reported by Ashley Kalberloh – https://app.br
+ eezeway.io/task/182043645\n- Full size trash bags (inventory marked YES\, 
+ needs restocking) – reported by Ashley Kalberloh – https://app.breezew
+ ay.io/task/182043645\n- Small size trash bags (inventory marked YES\, need
+ s restocking) – reported by Ashley Kalberloh – https://app.breezeway.i
+ o/task/182043645\n- Laundry pods (inventory marked YES\, needs restocking)
+  – reported by Ashley Kalberloh – https://app.breezeway.io/task/182043
+ 645\n- Dryer sheets (inventory marked YES\, needs restocking) – reported
+  by Ashley Kalberloh – https://app.breezeway.io/task/182043645\n- Handso
+ ap (inventory marked YES\, needs restocking) – reported by Ashley Kalber
+ loh – https://app.breezeway.io/task/182043645\n- Shampoo (inventory mark
+ ed YES\, needs restocking) – reported by Ashley Kalberloh – https://ap
+ p.breezeway.io/task/182043645\n- Conditioner (inventory marked YES\, needs
+  restocking) – reported by Ashley Kalberloh – https://app.breezeway.io
+ /task/182043645\n- Body wash (inventory marked YES\, needs restocking) –
+  reported by Ashley Kalberloh – https://app.breezeway.io/task/182043645\
+ n- Bleach (inventory marked YES\, needs restocking) – reported by Ashley
+  Kalberloh – https://app.breezeway.io/task/182043645\n- All purpose clea
+ ner (inventory marked YES\, needs restocking) – reported by Ashley Kalbe
+ rloh – https://app.breezeway.io/task/182043645\n- Stain remover (invento
+ ry marked YES\, needs restocking) – reported by Ashley Kalberloh – htt
+ ps://app.breezeway.io/task/182043645\n- Guest amenities need to be re-stoc
+ ked (requirement answered YES) – reported by Ashley Kalberloh – https:
+ //app.breezeway.io/task/182043645\n- Dish sponge needs replaced (requireme
+ nt answered YES) – reported by Ashley Kalberloh – https://app.breezewa
+ y.io/task/182043645\n\nListing in Guesty: https://app.guesty.com/propertie
+ s/6a8c9323fd3983001231f807/summary
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2945a353c3e1a036edc878@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261221T092835
 DTEND;TZID=America/Chicago:20261221T102835
 SUMMARY:Repair unresponsive heater control pad - 712THIRD - NEW
@@ -415,7 +415,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2bbfa7389b44d6b3c64fe2@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261223T080000
 DTEND;TZID=America/Chicago:20261223T090000
 SUMMARY:Restock: 1601 N Starnes Rd – laundry pods\, dish sponge\, guest a
@@ -436,7 +436,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2bbfa8389b44d6b3c64ff3@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261223T080000
 DTEND;TZID=America/Chicago:20261223T090000
 SUMMARY:Restock: 5 Wheatley Ln – dryer sheets\, guest amenities\, bathroo
@@ -456,8 +456,27 @@ DESCRIPTION:Status: pending\nTask: INV-9  Type: inventory\nListing: 5WHEATL
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:guesty-task-6b2d117528b220b9b360f76c@reliance-guesty-feed
+DTSTAMP:20261228T205556Z
+DTSTART;TZID=America/Chicago:20261224T080000
+DTEND;TZID=America/Chicago:20261224T090000
+SUMMARY:Maintenance: 5 Wheatley Ln – missing decorative bicycle pillow - 
+ 5WHEATLEY - NEW
+LOCATION:5 Wheatley Lane\, Bella Vista\, Arkansas 72715\, United States of 
+ America
+DESCRIPTION:Status: confirmed\nTask: MNT-51  Type: maintenance\nListing: 5W
+ HEATLEY - NEW  / Sleeps 12+Hot Tub+Bike Workshop+Beautiful View\n\nNotes:\
+ n- Missing decorative pillow: "Decorative bicycle pillow that goes in down
+ stairs queen bedroom\; tan with the bicycle on it is missing. Cannot find 
+ on property." (Breezeway reported issue\, Maintenance\, Medium priority\, 
+ status Created) – reported by Jessica Samuels on Dec 23 at 9:06 AM CT 
+ – https://app.breezeway.io/task/182510093\n\nListing in Guesty: https://
+ app.guesty.com/properties/6a8c93120606f50012c533b2/summary
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:guesty-task-6b2d117357e23a938392f23a@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261224T080000
 DTEND;TZID=America/Chicago:20261224T090000
 SUMMARY:Restock: 5 Lomond Ln – shower curtain liners - 5LOMOND - NEW
@@ -476,7 +495,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2d117157e23a938392f234@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261224T080000
 DTEND;TZID=America/Chicago:20261224T090000
 SUMMARY:Restock: 3 Roding Cir – toilet paper\, sugar\, laundry pods\, all
@@ -497,27 +516,8 @@ DESCRIPTION:Status: pending\nTask: INV-10  Type: inventory\nListing: 3RODIN
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:guesty-task-6b2d117528b220b9b360f76c@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
-DTSTART;TZID=America/Chicago:20261224T080000
-DTEND;TZID=America/Chicago:20261224T090000
-SUMMARY:Maintenance: 5 Wheatley Ln – missing decorative bicycle pillow - 
- 5WHEATLEY - NEW
-LOCATION:5 Wheatley Lane\, Bella Vista\, Arkansas 72715\, United States of 
- America
-DESCRIPTION:Status: pending\nTask: MNT-51  Type: maintenance\nListing: 5WHE
- ATLEY - NEW  / Sleeps 12+Hot Tub+Bike Workshop+Beautiful View\n\nNotes:\n-
-  Missing decorative pillow: "Decorative bicycle pillow that goes in downst
- airs queen bedroom\; tan with the bicycle on it is missing. Cannot find on
-  property." (Breezeway reported issue\, Maintenance\, Medium priority\, st
- atus Created) – reported by Jessica Samuels on Dec 23 at 9:06 AM CT – 
- https://app.breezeway.io/task/182510093\n\nListing in Guesty: https://app.
- guesty.com/properties/6a8c93120606f50012c533b2/summary
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
 UID:guesty-task-6b2e64c1b07d722664cf7686@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261225T080000
 DTEND;TZID=America/Chicago:20261225T090000
 SUMMARY:Maintenance: 5 Lomond Ln – missing living room blanket - 5LOMOND 
@@ -535,7 +535,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2e64c2b0b0f631f92ef77f@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261225T080000
 DTEND;TZID=America/Chicago:20261225T090000
 SUMMARY:Restock: 3269 Dead Horse Mountain Rd – remote batteries - 3269HOR
@@ -552,7 +552,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2f03ebead5e0e36db5c089@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261225T174500
 DTEND;TZID=America/Chicago:20261225T184500
 SUMMARY:AC Issue | 68HOPE - 68HOPE - NEW
@@ -566,7 +566,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2fea992d6063b90ae16eb1@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261226T102601
 DTEND;TZID=America/Chicago:20261226T112601
 SUMMARY:Inspect possible propane smell downstairs - 712THIRD - NEW
@@ -585,7 +585,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b3105c6f41230fc9b149579@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261227T080000
 DTEND;TZID=America/Chicago:20261227T090000
 SUMMARY:Restock: 1203 SE Benton St – coffee creamers\, dish sponge\, gues
@@ -608,7 +608,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2982b5b41e6b6421319ace@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261227T090000
 DTEND;TZID=America/Chicago:20261227T100000
 SUMMARY:Owner Arrival QC - 68HOPE - Dec 27\, 2026 - 68HOPE - NEW
@@ -624,7 +624,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b325790a6965a0d99127fe7@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261228T080000
 DTEND;TZID=America/Chicago:20261228T090000
 SUMMARY:Maintenance: 68 Hope Dr – left 3 stacks of dishes unclean - 68HOP
@@ -642,7 +642,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b32578eae0bb8c2bf7db6d7@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261228T080000
 DTEND;TZID=America/Chicago:20261228T090000
 SUMMARY:Restock: 68 Hope Dr – toilet paper\, paper towels\, coffee\, soap
@@ -687,7 +687,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b32578ba6965a0d99127fe1@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261228T080000
 DTEND;TZID=America/Chicago:20261228T090000
 SUMMARY:Restock: 3 Roding Cir – dish sponge\, guest amenities\, soap cont
@@ -713,7 +713,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b32578cb07d722664d41a93@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261228T080000
 DTEND;TZID=America/Chicago:20261228T090000
 SUMMARY:Restock: 8442 E McNelly Rd - BARN – laundry pods\, dryer sheets -
@@ -736,7 +736,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b325791ae0bb8c2bf7db6dd@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261228T080000
 DTEND;TZID=America/Chicago:20261228T090000
 SUMMARY:Restock: 3 Brookhaven Ct – toilet paper\, paper towels\, dish spo
@@ -758,7 +758,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b325792f41230fc9b161dab@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261228T080000
 DTEND;TZID=America/Chicago:20261228T090000
 SUMMARY:Restock: 712 SW 3rd St – trash bags\, laundry pods\, dryer sheets
@@ -789,13 +789,13 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b31d2b6ead5e0e36de3c455@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261229T110000
 DTEND;TZID=America/Chicago:20261229T120000
 SUMMARY:Inspect ceiling leak in master bath - 57FAIRWAY - NEW
 LOCATION:57 Fairway Drive\, Bella Vista\, Arkansas 72714\, United States of
   America
-DESCRIPTION:Status: confirmed\nTask: MNT-59  Type: maintenance\nListing: 57
+DESCRIPTION:Status: completed\nTask: MNT-59  Type: maintenance\nListing: 57
  FAIRWAY - NEW  / Golf & Nature Escape+Sleeps 6+Secure MTB Storage\nReserva
  tion: HA-ntioaZe\n\nNotes:\nInspect and repair ceiling leak. Guest reports
   water dripping from the ceiling in the master bath\, noticed just now and
@@ -807,7 +807,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6ad7c3b1914ba80bb715e3bc@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 TRANSP:TRANSPARENT
@@ -827,7 +827,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b31dbf0fe730fab543361bc@reliance-guesty-feed
-DTSTAMP:20261228T180110Z
+DTSTAMP:20261228T205556Z
 DTSTART;TZID=America/Chicago:20261231T090000
 DTEND;TZID=America/Chicago:20261231T100000
 SUMMARY:Owner Arrival QC - 63Lancaster - Dec 31 - 63LANCASTER - NEW
