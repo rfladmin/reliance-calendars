@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:guesty-task-6b2419ac6f8c3653666c6d90@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 TRANSP:TRANSPARENT
@@ -50,7 +50,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b1d6625af1b1f257397a58d@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -70,7 +70,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b201778ce5b08450da6decc@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261225
 TRANSP:TRANSPARENT
@@ -93,7 +93,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b11de2cc3fa5b00c31e6c50@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261203T151500
 DTEND;TZID=America/Chicago:20261203T161500
 SUMMARY:Pre- Owner Stay Checkin
@@ -103,7 +103,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b13245ba0efb43a9689e51f@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261207T080000
 DTEND;TZID=America/Chicago:20261207T090000
 SUMMARY:QUALITY- POST OWNER STAY FIXES - 712THIRD - NEW
@@ -123,7 +123,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b197c1daf347f0fc1e9aaae@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261209T100445
 DTEND;TZID=America/Chicago:20261209T110445
 SUMMARY:Repair slid-open window after storm - 52SWANAGE - NEW
@@ -142,7 +142,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2286bd539688e3262df0e8@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261216T080000
 DTEND;TZID=America/Chicago:20261216T090000
 SUMMARY:Restock: 14 Reading Lane – guest amenities\, extra toilet paper\,
@@ -162,7 +162,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2286be86562e7a707c4996@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261216T080000
 DTEND;TZID=America/Chicago:20261216T090000
 SUMMARY:Restock: 3269 Dead Horse Mountain Rd – paper towels\, coffee\, so
@@ -189,7 +189,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2528ce9215d282e9cc1e78@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261218T080000
 DTEND;TZID=America/Chicago:20261218T090000
 SUMMARY:Restock: 8442 E McNelly Rd - BARN – toilet paper\, paper towels\,
@@ -226,7 +226,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b20144e8cef17a85e15fe78@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261218T090000
 DTEND;TZID=America/Chicago:20261218T100000
 SUMMARY:Owner Arrival QC – 12RIVIERA - NEW (Rogers) – Fri Dec 18\, 2026
@@ -244,7 +244,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2014628cef17a85e15fff5@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261218T090000
 DTEND;TZID=America/Chicago:20261218T100000
 SUMMARY:Owner Arrival QC – 2801NOTTINGHAM - NEW (Bentonville) – Fri Dec
@@ -262,7 +262,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b201479ce5b08450da6d5ee@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261219T090000
 DTEND;TZID=America/Chicago:20261219T100000
 SUMMARY:Owner Arrival QC – 1102STRATTON- NEW (Rogers) – Sat Dec 19\, 20
@@ -280,7 +280,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b291e2c2d9e1b3f78c1a9c6@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261221T080000
 DTEND;TZID=America/Chicago:20261221T090000
 SUMMARY:Restock: 712 SW 3rd St – tea bags\, guest amenities - 712THIRD - 
@@ -298,7 +298,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b291e2e2d9e1b3f78c1a9e4@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261221T080000
 DTEND;TZID=America/Chicago:20261221T090000
 SUMMARY:Restock: 5 Lomond Ln – creamers\, dryer sheets\, bleach\, salt & 
@@ -325,7 +325,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b291e2f04145fdc427f0de0@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261221T080000
 DTEND;TZID=America/Chicago:20261221T090000
 SUMMARY:Restock: 1102 Stratton Rd – all inventory items\, guest amenities
@@ -380,7 +380,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2945a353c3e1a036edc878@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261221T092835
 DTEND;TZID=America/Chicago:20261221T102835
 SUMMARY:Repair unresponsive heater control pad - 712THIRD - NEW
@@ -400,7 +400,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2bbfa7389b44d6b3c64fe2@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261223T080000
 DTEND;TZID=America/Chicago:20261223T090000
 SUMMARY:Restock: 1601 N Starnes Rd – laundry pods\, dish sponge\, guest a
@@ -421,7 +421,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2bbfa8389b44d6b3c64ff3@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261223T080000
 DTEND;TZID=America/Chicago:20261223T090000
 SUMMARY:Restock: 5 Wheatley Ln – dryer sheets\, guest amenities\, bathroo
@@ -442,7 +442,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2d117528b220b9b360f76c@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261224T080000
 DTEND;TZID=America/Chicago:20261224T090000
 SUMMARY:Maintenance: 5 Wheatley Ln – missing decorative bicycle pillow - 
@@ -461,7 +461,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2d117357e23a938392f23a@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261224T080000
 DTEND;TZID=America/Chicago:20261224T090000
 SUMMARY:Restock: 5 Lomond Ln – shower curtain liners - 5LOMOND - NEW
@@ -480,7 +480,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2d117157e23a938392f234@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261224T080000
 DTEND;TZID=America/Chicago:20261224T090000
 SUMMARY:Restock: 3 Roding Cir – toilet paper\, sugar\, laundry pods\, all
@@ -502,7 +502,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2e64c1b07d722664cf7686@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261225T080000
 DTEND;TZID=America/Chicago:20261225T090000
 SUMMARY:Maintenance: 5 Lomond Ln – missing living room blanket - 5LOMOND 
@@ -520,7 +520,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2e64c2b0b0f631f92ef77f@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261225T080000
 DTEND;TZID=America/Chicago:20261225T090000
 SUMMARY:Restock: 3269 Dead Horse Mountain Rd – remote batteries - 3269HOR
@@ -537,7 +537,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2f03ebead5e0e36db5c089@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261225T174500
 DTEND;TZID=America/Chicago:20261225T184500
 SUMMARY:AC Issue | 68HOPE - 68HOPE - NEW
@@ -551,7 +551,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2fea992d6063b90ae16eb1@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261226T102601
 DTEND;TZID=America/Chicago:20261226T112601
 SUMMARY:Inspect possible propane smell downstairs - 712THIRD - NEW
@@ -570,7 +570,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b3105c6f41230fc9b149579@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261227T080000
 DTEND;TZID=America/Chicago:20261227T090000
 SUMMARY:Restock: 1203 SE Benton St – coffee creamers\, dish sponge\, gues
@@ -593,7 +593,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b2982b5b41e6b6421319ace@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261227T090000
 DTEND;TZID=America/Chicago:20261227T100000
 SUMMARY:Owner Arrival QC - 68HOPE - Dec 27\, 2026 - 68HOPE - NEW
@@ -609,7 +609,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b325790a6965a0d99127fe7@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261228T080000
 DTEND;TZID=America/Chicago:20261228T090000
 SUMMARY:Maintenance: 68 Hope Dr – left 3 stacks of dishes unclean - 68HOP
@@ -627,7 +627,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b32578eae0bb8c2bf7db6d7@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261228T080000
 DTEND;TZID=America/Chicago:20261228T090000
 SUMMARY:Restock: 68 Hope Dr – toilet paper\, paper towels\, coffee\, soap
@@ -672,7 +672,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b32578cb07d722664d41a93@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261228T080000
 DTEND;TZID=America/Chicago:20261228T090000
 SUMMARY:Restock: 8442 E McNelly Rd - BARN – laundry pods\, dryer sheets -
@@ -695,7 +695,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b32578ba6965a0d99127fe1@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261228T080000
 DTEND;TZID=America/Chicago:20261228T090000
 SUMMARY:Restock: 3 Roding Cir – dish sponge\, guest amenities\, soap cont
@@ -721,7 +721,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b325791ae0bb8c2bf7db6dd@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261228T080000
 DTEND;TZID=America/Chicago:20261228T090000
 SUMMARY:Restock: 3 Brookhaven Ct – toilet paper\, paper towels\, dish spo
@@ -743,7 +743,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b325792f41230fc9b161dab@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261228T080000
 DTEND;TZID=America/Chicago:20261228T090000
 SUMMARY:Restock: 712 SW 3rd St – trash bags\, laundry pods\, dryer sheets
@@ -774,7 +774,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b35333fefb8841f916b331a@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 TRANSP:TRANSPARENT
@@ -795,7 +795,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b33a87c67dd62ad1f2673c9@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261229T080000
 DTEND;TZID=America/Chicago:20261229T090000
 SUMMARY:Maintenance: 3269 Dead Horse Mountain Rd – TV stand bolt\, bathro
@@ -825,7 +825,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b33a87c67dd62ad1f2673cf@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261229T080000
 DTEND;TZID=America/Chicago:20261229T090000
 SUMMARY:Restock: 12 Riviera Dr – paper towels\, laundry pods\, all purpos
@@ -846,7 +846,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b33a87d4bfa54c55c05c29b@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261229T080000
 DTEND;TZID=America/Chicago:20261229T090000
 SUMMARY:Restock: 14 Reading Ln – dish sponge\, soap containers\, paper to
@@ -874,7 +874,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b33a87bd48d5e53a68fe370@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261229T080000
 DTEND;TZID=America/Chicago:20261229T090000
 SUMMARY:Restock: 17 Purfleet Dr – paper towels\, sponges\, laundry pods\,
@@ -897,7 +897,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b33a87d52bec0264fcbd6b8@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261229T080000
 DTEND;TZID=America/Chicago:20261229T090000
 SUMMARY:Maintenance: 712 SW 3rd St – window sill damage - 712THIRD - NEW
@@ -915,7 +915,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b33a87c52bec0264fcbd6a9@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261229T080000
 DTEND;TZID=America/Chicago:20261229T090000
 SUMMARY:Restock: 3269 Dead Horse Mountain Rd – toilet paper\, coffee crea
@@ -950,7 +950,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b33a87b4bfa54c55c05c291@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261229T080000
 DTEND;TZID=America/Chicago:20261229T090000
 SUMMARY:Restock: 5 Wheatley Ln – paper towels\, coffee creamers\, coffee 
@@ -978,7 +978,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b31d2b6ead5e0e36de3c455@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261229T110000
 DTEND;TZID=America/Chicago:20261229T120000
 SUMMARY:Inspect ceiling leak in master bath - 57FAIRWAY - NEW
@@ -996,7 +996,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b34fa555ec27c67adc807c7@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261230T080000
 DTEND;TZID=America/Chicago:20261230T090000
 SUMMARY:Restock: 1203 SE Benton St – laundry pods\, shampoo\, conditioner
@@ -1021,7 +1021,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b34fa56800028ec2278e215@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261230T080000
 DTEND;TZID=America/Chicago:20261230T090000
 SUMMARY:Maintenance: 5 Wheatley Ln – left clothing - 5WHEATLEY - NEW
@@ -1039,7 +1039,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b34fa5680b4bafe5e9ac2b4@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261230T080000
 DTEND;TZID=America/Chicago:20261230T090000
 SUMMARY:Restock: 5 Lomond Ln – sugar - 5LOMOND - NEW
@@ -1059,7 +1059,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b34fa56d48d5e53a691a426@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261230T080000
 DTEND;TZID=America/Chicago:20261230T090000
 SUMMARY:Restock: 2801 SW Nottingham Ave – guest amenities\, toilet paper\
@@ -1081,7 +1081,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6ad7c3b1914ba80bb715e3bc@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 TRANSP:TRANSPARENT
@@ -1101,7 +1101,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b364c7ed48d5e53a69339ba@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261231T080000
 DTEND;TZID=America/Chicago:20261231T090000
 SUMMARY:Restock: 1601 N Starnes Rd – paper towels\, all purpose cleaner\,
@@ -1127,7 +1127,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b364c82d48d5e53a69339c4@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261231T080000
 DTEND;TZID=America/Chicago:20261231T090000
 SUMMARY:Restock: 52 Swanage Dr – dish sponge - 52SWANAGE - NEW
@@ -1143,7 +1143,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b364c80e7c096d9fa0ef292@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261231T080000
 DTEND;TZID=America/Chicago:20261231T090000
 SUMMARY:Restock: 63 Lancaster Dr – toilet paper\, paper towels\, coffee\,
@@ -1179,7 +1179,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:guesty-task-6b31dbf0fe730fab543361bc@reliance-guesty-feed
-DTSTAMP:20261231T235613Z
+DTSTAMP:20270101T150608Z
 DTSTART;TZID=America/Chicago:20261231T090000
 DTEND;TZID=America/Chicago:20261231T100000
 SUMMARY:Owner Arrival QC - 63Lancaster - Dec 31 - 63LANCASTER - NEW
@@ -1192,5 +1192,77 @@ DESCRIPTION:Status: confirmed\nTask: INS-95  Type: inspection\nListing: 63L
  lin - 63 Lancaster Dec 31\n\nListing in Guesty: https://app.guesty.com/pro
  perties/6a8c933be727b00012d203ad/summary
 STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6b379ec952bec0264fcfae34@reliance-guesty-feed
+DTSTAMP:20270101T150608Z
+DTSTART;TZID=America/Chicago:20270101T080000
+DTEND;TZID=America/Chicago:20270101T090000
+SUMMARY:Restock: 106 W Elm St – snacks for welcome basket - 106ELM- NEW
+LOCATION:106 West Elm Street Ste 201\, Rogers\, Arkansas 72756\, United Sta
+ tes of America
+DESCRIPTION:Status: pending\nTask: INV-30  Type: inventory\nListing: 106ELM
+ - NEW / New! Ultimate Luxury+The Novel+Downtown Rogers+2BR\n\nNotes:\n- Sn
+ acks for welcome basket\, completely out ("Supplies needed" field: "Snacks
+  for welcome basket\, completely out") – reported by Jessica Gregory on 
+ Dec 31\, 2026 – https://app.breezeway.io/task/183051677\n\nListing in Gu
+ esty: https://app.guesty.com/properties/6a8c930dcf35860012d3290d/summary
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6b379ecb4bfa54c55c0a3b12@reliance-guesty-feed
+DTSTAMP:20270101T150608Z
+DTSTART;TZID=America/Chicago:20270101T080000
+DTEND;TZID=America/Chicago:20270101T090000
+SUMMARY:Restock: 68 Hope Dr – dish sponge - 68HOPE - NEW
+LOCATION:68 Hope Drive\, Bella Vista\, Arkansas 72715\, United States of Am
+ erica
+DESCRIPTION:Status: pending\nTask: INV-31  Type: inventory\nListing: 68HOPE
+  - NEW  / NEW! Bike from the backyard Trail! Sleeps 9+\n\nNotes:\n- Dish s
+ ponge needs replaced (requirement answered YES) – reported by Misty Fern
+ andez on Dec 31\, 2026 – https://app.breezeway.io/task/183001241\n\nList
+ ing in Guesty: https://app.guesty.com/properties/6a8c934ae727b00012d2070e/
+ summary
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6b379ecd4bfa54c55c0a3b2d@reliance-guesty-feed
+DTSTAMP:20270101T150608Z
+DTSTART;TZID=America/Chicago:20270101T080000
+DTEND;TZID=America/Chicago:20270101T090000
+SUMMARY:Restock: 3269 Dead Horse Mountain Rd – paper towels\, dish sponge
+  - 3269HORSE - NEW
+LOCATION:3269 Dead Horse Mountain Road\, Fayetteville\, Arkansas 72701\, Un
+ ited States of America
+DESCRIPTION:Status: pending\nTask: INV-32  Type: inventory\nListing: 3269HO
+ RSE - NEW  / NEW! Pool+Hot Tub+Dogs OK! Game Room\n\nNotes:\n- Paper towel
+ s (inventory restock list marked YES\; "We have enough for this guest but 
+ will need for next turn") – reported by Katrina Ingraham on Dec 31\, 202
+ 6 – https://app.breezeway.io/task/183068857\n- Dish sponge needs replace
+ d (requirement answered YES) – reported by Katrina Ingraham on Dec 31\, 
+ 2026 – https://app.breezeway.io/task/183068857\n\nListing in Guesty: htt
+ ps://app.guesty.com/properties/6a8c934dc666c80010fd6717/summary
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:guesty-task-6b379ecf4bfa54c55c0a3b39@reliance-guesty-feed
+DTSTAMP:20270101T150608Z
+DTSTART;TZID=America/Chicago:20270101T080000
+DTEND;TZID=America/Chicago:20270101T090000
+SUMMARY:Restock: 811 N 26th St – toilet paper\, all purpose cleaner\, Qti
+ ps - 811TWENTY6 - NEW
+LOCATION:811 North 26th Street\, Rogers\, Arkansas 72756\, United States of
+  America
+DESCRIPTION:Status: pending\nTask: INV-33  Type: inventory\nListing: 811TWE
+ NTY6 - NEW  / Walk to Trails | Dog Friendly | Sleeps 6 | King\n\nNotes:\n-
+  Toilet paper (inventory restock list marked YES) – reported by Jessica 
+ Gregory on Dec 31\, 2026 – https://app.breezeway.io/task/178461816\n- Al
+ l purpose cleaner (inventory restock list marked YES) – reported by Jess
+ ica Gregory on Dec 31\, 2026 – https://app.breezeway.io/task/178461816\n
+ - Qtips ("Supplies needed" field: "Qtips??") – reported by Jessica Grego
+ ry on Dec 31\, 2026 – https://app.breezeway.io/task/178461816\n\nListing
+  in Guesty: https://app.guesty.com/properties/6a8c9333f0a9d50014724982/sum
+ mary
+STATUS:TENTATIVE
 END:VEVENT
 END:VCALENDAR
